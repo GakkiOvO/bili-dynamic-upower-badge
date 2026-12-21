@@ -17,7 +17,7 @@
 > 商店版正在准备中，下面的链接先用占位符，正式发布后替换。
 
 1. 先给浏览器装 [Tampermonkey](https://www.tampermonkey.net/)（篡改猴）。Chrome / Edge 装完记得把图标固定到工具栏（点右上角拼图图标 → 图钉），不然找不到入口
-2. 打开 Greasy Fork 上的脚本页：`https://greasyfork.org/zh-CN/scripts/000000-bili-dynamic-upower-badge` ← *占位链接，发布后替换*
+2. 打开 Greasy Fork 上的脚本页：`https://greasyfork.org/zh-CN/scripts/000000-bili-dynamic-upower-show-filter` ← *占位链接，发布后替换*
 3. 点页面上的绿色「安装此脚本」，Tampermonkey 会弹出安装页，确认脚本名和权限后点「安装」
 4. 刷新 `https://www.bilibili.com/`，鼠标悬停顶部「动态」，弹窗里充电专属的视频动态会带上角标和「充电」标签
 
