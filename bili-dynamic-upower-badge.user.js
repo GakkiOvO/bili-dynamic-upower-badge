@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         B站首页 · 动态弹窗充电专属角标
 // @namespace    bili-dynamic-upower-badge
-// @version      1.0.0
+// @version      1.1.0
 // @description  首页顶部「动态」悬停弹窗里，给充电专属的视频动态缩略图补上和动态详情页一致的「充电专属」角标
 // @license      MIT
 // @match        https://www.bilibili.com/*
@@ -31,9 +31,10 @@
     var st = document.createElement('style');
     st.id = STYLE_ID;
     st.textContent =
-      '.' + BADGE_CLS + '{position:absolute;top:6px;right:6px;height:19px;padding:0 4px;box-sizing:border-box;' +
+      '.' + BADGE_CLS + '{position:absolute;top:4px;right:4px;height:19px;padding:0 4px;box-sizing:border-box;' +
         'display:flex;align-items:center;justify-content:center;border-radius:2px;background:#ff6699;color:#fff;' +
-        'font-size:12px;font-weight:400;line-height:12px;z-index:10;pointer-events:none;user-select:none;}' +
+        'font-size:12px;font-weight:400;line-height:12px;z-index:10;pointer-events:none;user-select:none;' +
+        'transform:scale(.68);transform-origin:100% 0;}' +
       '.' + BADGE_CLS + ' .b-img{position:relative;width:16px;height:16px;flex:none;}' +
       '.' + BADGE_CLS + ' .b-img img{display:block;width:16px;height:16px;}';
     (document.head || document.documentElement).appendChild(st);
